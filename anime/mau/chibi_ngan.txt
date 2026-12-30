@@ -1,0 +1,18 @@
+TÊN: Món quà của bé Na
+VAI: Na = bé gái; Mẹ = mẹ quê
+NHẠC: nhẹ
+
+CẢNH: cánh đồng | Na
+[Na: đi, cười]
+KỂ: Sáng nay, bé Na dậy thật sớm để đi tìm một món quà.
+[Na: vẫy tay, cười]
+Na (cười): Hôm nay là sinh nhật mẹ đó!
+
+CẢNH: sân nhà quê | Mẹ, Na
+Mẹ (ngạc nhiên): Na ơi, con đi đâu từ sớm vậy?
+Na (cười): Con hái hoa tặng mẹ nè!
+Mẹ (ấm áp): Ôi, bông hoa đẹp quá. Mẹ vui lắm!
+[Na: ôm]
+KỂ: Món quà nhỏ xíu, mà mẹ cười suốt cả ngày.
+
+KẾT: Quà nhỏ thôi, | thương thật nhiều.
