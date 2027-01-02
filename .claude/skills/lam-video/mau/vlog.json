@@ -1,0 +1,14 @@
+{
+  "ten": "[CẦN ĐIỀN: tên ngày]",
+  "huong": ["doc"],
+  "nhac": "nhe_nhang",
+  "nhac_to": 0.6,
+  "phu_de": "nhan_tu",
+  "canh": [
+    {"file": "quay/khoanh_khac_la.mp4", "tu": 0, "den": 3},
+    {"file": "quay/sang.mp4", "tu": 0, "den": 4, "chuyen": "den", "chu": {"kieu": "dong_ho", "chu": "[CẦN ĐIỀN: giờ]", "den": 3}},
+    {"file": "quay/noi_1.mp4", "bo_lang": true},
+    {"file": "quay/nau_an.mp4", "toc_do": 6, "tieng_goc": 0},
+    {"file": "quay/noi_2.mp4", "bo_lang": true}
+  ]
+}

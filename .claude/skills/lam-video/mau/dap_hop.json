@@ -1,0 +1,15 @@
+{
+  "ten": "[CẦN ĐIỀN: tên sản phẩm]",
+  "huong": ["ngang", "doc"],
+  "giong": "Hải Đăng",
+  "nhac": "nhe_nhang",
+  "nhac_to": 0.7,
+  "phu_de": "nhan_tu",
+  "canh": [
+    {"file": "quay/can_canh.mp4", "tu": 0, "loi": "[CẦN ĐIỀN: kết luận gây tò mò]", "hieu_ung": "zoom_vao"},
+    {"file": "quay/noi_truoc_may.mp4", "bo_lang": true},
+    {"file": "quay/mo_hop.mp4", "tu": 0, "den": 6, "tieng_goc": 1, "phu_de": false, "ghi_chu": "giữ tiếng bóc hộp", "chu": {"kieu": "nhan", "chu": "Đập hộp", "den": 2}},
+    {"anh": "quay/san_pham.jpg", "loi": "[CẦN ĐIỀN]", "hieu_ung": "zoom_ra", "chu": {"kieu": "thong_so", "chu": ["[CẦN ĐIỀN]", "[CẦN ĐIỀN]", "[CẦN ĐIỀN]"]}},
+    {"the": {"tieu_de": "Nên mua không?", "dong": [["Hợp với", "[CẦN ĐIỀN]"], ["Chưa hợp với", "[CẦN ĐIỀN]"]]}, "loi": "[CẦN ĐIỀN]"}
+  ]
+}

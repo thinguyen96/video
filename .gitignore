@@ -2,3 +2,6 @@ out/
 __pycache__/
 *.pyc
 job.json
+
+# Cảnh quay và video làm bằng skill lam-video: kho công khai, không đưa lên
+/du_an/

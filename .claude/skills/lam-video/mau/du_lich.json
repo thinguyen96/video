@@ -1,0 +1,15 @@
+{
+  "ten": "[CẦN ĐIỀN: tên chuyến đi]",
+  "huong": ["ngang", "doc"],
+  "giong": "Ngọc Huyền",
+  "nhac": "tuoi_sang",
+  "phu_de": "cau",
+  "canh": [
+    {"file": "quay/canh_dep_nhat.mp4", "tu": 0, "loi": "[CẦN ĐIỀN: câu mở đầu]", "mau": "am", "hieu_ung": "zoom_vao", "chu": {"kieu": "tieu_de", "chu": "[CẦN ĐIỀN]", "den": 2.5}},
+    {"file": "quay/len_duong.mp4", "toc_do": 3, "tu": 0, "den": 12, "tieng_goc": 0.3},
+    {"file": "quay/diem_den.mp4", "tu": 0, "loi": "[CẦN ĐIỀN]", "chu": {"kieu": "dia_danh", "chu": "[CẦN ĐIỀN: địa danh]", "den": 3}},
+    {"file": "quay/tieng_hien_truong.mp4", "tu": 0, "den": 3, "ghi_chu": "để nguyên tiếng, không lời"},
+    {"file": "quay/mon_an.mp4", "tu": 0, "loi": "[CẦN ĐIỀN]", "mau": "tuoi"},
+    {"the": {"tieu_de": "Tổng chi phí", "dong": [["Đi lại", "[CẦN ĐIỀN]"], ["Chỗ ở", "[CẦN ĐIỀN]"], ["Ăn uống", "[CẦN ĐIỀN]"]]}, "loi": "[CẦN ĐIỀN]", "chuyen": "den"}
+  ]
+}
