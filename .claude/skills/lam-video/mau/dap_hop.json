@@ -1,15 +1,21 @@
 {
-  "ten": "[CẦN ĐIỀN: tên sản phẩm]",
-  "huong": ["ngang", "doc"],
+  "ten": "Đập hộp [CẦN ĐIỀN: tên máy]",
+  "huong": ["doc", "ngang"],
   "giong": "Hải Đăng",
   "nhac": "nhe_nhang",
   "nhac_to": 0.7,
   "phu_de": "nhan_tu",
   "canh": [
-    {"file": "quay/can_canh.mp4", "tu": 0, "loi": "[CẦN ĐIỀN: kết luận gây tò mò]", "hieu_ung": "zoom_vao"},
-    {"file": "quay/noi_truoc_may.mp4", "bo_lang": true},
-    {"file": "quay/mo_hop.mp4", "tu": 0, "den": 6, "tieng_goc": 1, "phu_de": false, "ghi_chu": "giữ tiếng bóc hộp", "chu": {"kieu": "nhan", "chu": "Đập hộp", "den": 2}},
-    {"anh": "quay/san_pham.jpg", "loi": "[CẦN ĐIỀN]", "hieu_ung": "zoom_ra", "chu": {"kieu": "thong_so", "chu": ["[CẦN ĐIỀN]", "[CẦN ĐIỀN]", "[CẦN ĐIỀN]"]}},
-    {"the": {"tieu_de": "Nên mua không?", "dong": [["Hợp với", "[CẦN ĐIỀN]"], ["Chưa hợp với", "[CẦN ĐIỀN]"]]}, "loi": "[CẦN ĐIỀN]"}
+    {"file": "quay/01_can_canh.mp4", "loi": "[CẦN ĐIỀN: giá]đ cho món này. Có đáng không? Mở hộp rồi tính.", "hieu_ung": "zoom_vao", "chu": {"kieu": "tieu_de", "chu": "ĐÁNG TIỀN KHÔNG?", "den": 2.5}},
+    {"file": "quay/02_hop.mp4", "loi": "Đây là [CẦN ĐIỀN: tên máy]. Mình mua ở [CẦN ĐIỀN: nơi mua], bằng tiền của mình.", "chu": {"kieu": "nhan", "chu": "[CẦN ĐIỀN: tên máy]"}},
+    {"file": "quay/03_boc_hop.mp4", "den": 4, "tieng_goc": 1, "phu_de": false, "ghi_chu": "chỉ tiếng bóc hộp, không lời"},
+    {"file": "quay/04_phu_kien.mp4", "loi": "Trong hộp có [CẦN ĐIỀN: phụ kiện]. Còn thiếu [CẦN ĐIỀN: món không kèm], bạn phải mua thêm."},
+    {"file": "quay/05_cam_tay.mp4", "loi": "Cầm lên, điều đầu tiên mình thấy là [CẦN ĐIỀN: cảm giác thật]."},
+    {"file": "quay/06_chi_tiet.mp4", "loi": "Ba thông số đáng chú ý nhất đây.", "den": 5, "hieu_ung": "zoom_vao", "chu": {"kieu": "thong_so", "chu": ["[CẦN ĐIỀN: thông số 1]", "[CẦN ĐIỀN: thông số 2]", "[CẦN ĐIỀN: thông số 3]"]}},
+    {"file": "quay/07_dung_thu.mp4", "loi": "Mình thử luôn [CẦN ĐIỀN: việc thử]. Kết quả là [CẦN ĐIỀN: kết quả thật]."},
+    {"file": "quay/08_diem_thich.mp4", "loi": "Thích nhất: [CẦN ĐIỀN: điểm thích].", "chu": {"kieu": "nhan", "chu": "Thích"}},
+    {"file": "quay/09_diem_che.mp4", "loi": "Chưa ưng: [CẦN ĐIỀN: điểm chưa ưng].", "chu": {"kieu": "nhan", "chu": "Chưa ưng"}},
+    {"the": {"tieu_de": "Nên mua không?", "dong": [["Hợp", "[CẦN ĐIỀN]"], ["Chưa hợp", "[CẦN ĐIỀN]"], ["Giá", "[CẦN ĐIỀN]đ"]]}, "loi": "Hợp với [CẦN ĐIỀN: ai]. Nếu bạn cần [CẦN ĐIỀN: nhu cầu khác], hãy xem món khác."},
+    {"file": "quay/10_ket.mp4", "loi": "Đây mới là ấn tượng đầu. Bạn muốn mình thử kỹ phần nào, bình luận nhé."}
   ]
 }

@@ -26,7 +26,7 @@ python3 -m venv ~/lam-video-venv
 ~/lam-video-venv/bin/pip install vieneu==3.8.7 tokenizers==0.22.2 huggingface-hub==1.33.0 --extra-index-url https://download.pytorch.org/whl/cpu
 ```
 
-Trên Windows thay `bin/` bằng `Scripts/`. Lần đầu chạy sẽ tải mô hình giọng đọc và nghe chữ từ Hugging Face.
+Nếu có thư mục `venv/` cạnh tệp này (bản zip cho Windows, tạo bằng `CAI_DAT.bat`) thì dùng `venv/Scripts/python.exe`, khỏi cài lại. Trên Windows thay `bin/` bằng `Scripts/`. Lần đầu chạy sẽ tải mô hình giọng đọc và nghe chữ từ Hugging Face.
 
 ## Quy trình
 

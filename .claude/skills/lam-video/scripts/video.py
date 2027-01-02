@@ -15,7 +15,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 DAY = os.path.dirname(os.path.abspath(__file__))
-KHO = os.path.abspath(os.path.join(DAY, '..', '..', '..', '..'))
+KHO = os.path.join(DAY, '..', 'kho')                            # bản zip mang theo các tệp cần của kho
+if not os.path.isdir(KHO): KHO = os.path.join(DAY, '..', '..', '..', '..')
+KHO = os.path.abspath(KHO)
 PHONG_CHU = os.path.join(KHO, 'engine', 'assets', 'fonts', 'Montserrat.ttf')
 SR, FPS = 48000, 30
 CO = {'ngang': (1920, 1080), 'doc': (1080, 1920), 'vuong': (1080, 1080)}
